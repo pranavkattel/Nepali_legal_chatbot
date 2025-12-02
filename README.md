@@ -1,4 +1,4 @@
-# Nepal Legal Assistant 
+﻿# Nepal Legal Assistant 
 
 A comprehensive, AI-powered legal assistant for Nepal's Constitution and legal framework. Built with FastAPI backend, featuring advanced conversation memory, voice interaction, and a stunning Nepal-themed frontend.
 
@@ -941,3 +941,4 @@ We welcome feature requests! Please:
 - [ ] Custom document upload
 - [ ] Multi-tenant support
 - [ ] Analytics dashboard
+
